@@ -1,0 +1,12 @@
+PHYS 474 HW2: PtSn4 Resistivity Analysis Results
+==================================================
+
+Temperature_300K: 3.000e+02
+Temperature_4K: 4.010e+00
+Resistivity_300K_uohm_cm: 5.817e+01
+Resistivity_4K_uohm_cm: 1.433e-02
+Scattering_time_300K_s: 6.101e-14
+Scattering_time_4K_s: 2.477e-11
+Thermal_conductivity_300K_W_per_mK: 1.260e+01
+Thermal_conductivity_4K_W_per_mK: 6.836e+02
+Lorenz_number: 2.443e-08
